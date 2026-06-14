@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Analyzer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        input {
+            display: block;
+            margin: 10px 0;
+            padding: 8px;
+            width: 250px;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid green;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: brown;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Result Analyzer</h1>
+
+    <input type="text" id="studentName" placeholder="Enter Student Name">
+
+    <input type="number" id="score1" placeholder="Subject 1 Score">
+    <input type="number" id="score2" placeholder="Subject 2 Score">
+    <input type="number" id="score3" placeholder="Subject 3 Score">
+    <input type="number" id="score4" placeholder="Subject 4 Score">
+    <input type="number" id="score5" placeholder="Subject 5 Score">
+
+    <button onclick="analyzeResult()">Analyze Result</button>
+
+    <div id="result"></div>
+
+    <h2>Student Records</h2>
+
+    <p><strong>Total Students:</strong> <span id="studentCount">0</span></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Total Score</th>
+                <th>Average Score</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="./student score.js"></script>
+
+</body>
+</html>
